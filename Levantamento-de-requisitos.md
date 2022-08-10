@@ -1,4 +1,3 @@
-# Levantamento de requisitas
 - Entidades Principais, Pizza, Ordem, Cliente
 - Informações da Pizza: Nome, Preço, Categoria e igredientes e Tamanhos possíveis.
 - Informações do Cliente: Estado Civil,  data de nascimento, número de telefone endereço, nome e email e sexo. Sendo o campo endereço nome e número de telefone obrigatórios
