@@ -1,5 +1,5 @@
 - [Levantamento de requisitos](https://github.com/vituhugo/pizzeria/wiki/Levantamento-de-requisitos)
-- Definição do banco de dados
+- [Definição do banco de dados](https://github.com/vituhugo/pizzeria/wiki/Database-definition)
 - Definição de rotas
 - Definição das requisições e respostas HTTP
 - Desenvolvimento da API
