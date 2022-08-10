@@ -1,0 +1,17 @@
+- Levantar os requisitos.
+- Criar o banco de dados.
+	- Modelagem de banco de dados
+	- Relaciconamento de banco de dados
+	- Join, left join, right join
+- Definir as rotas
+	- REST, RESTFUL
+	- VERBOS HTTP [GET, POST, DELETE, PATCH, PUT]
+	- Código HTTP de requests
+- Definir as respostas
+	- JSON
+	- Código de resposta HTTP
+- Programar API
+	- Definir padrões de código
+	- Express
+	- Sequelize
+	- Clean Code
