@@ -1,12 +1,13 @@
 - Entidades Principais, Pizza, Ordem, Cliente
-- Eu como cliente, preciso conseguir ver as informações das pizzas, com seu nome, preço, categorias, igredientes e os preços pelo seus tamanhos.
-- Eu como atendente, preciso conseguir ver as informações do cliente que fez o pedido, como: Estado Civil,  data de nascimento, número de telefone, endereço, nome, email e sexo. Sendo o campo endereço nome, email e número de telefone obrigatórios.
-- Eu como cliente tenho que conseguir fazer um pedido, e tenho que poder escolher a pizza, o tamanho, quantidade e ingredientes que gostaria de remover.
-- Eu como cliente preciso informar o método de pagamento ao fazer o pedido.
-- Eu como atendente tenho que conseguir visualizar o valor de um pedido e de seus items que estavam no momento da venda.
-- Eu como cliente tenho que conseguir visualizar o status atual do pedido.
-- Eu como atendente tenho que visualiar o endereço de um pedido assim com as informações pessoais do cliente que o pediu
-- Eu como cliente tenho que conseguir remover os igrêdientes de um item específcio do meu pedido.
-- Eu como atendente preciso poder desativar uma pizza do cardápio quando não houver mais disponibilidade dela.
-- Eu como cliente preciso ter muitos endereços e preciso de um endereço padrão.
-- Eu como atendente preciso cadastrar varias categorias em uma pizza.
+- Eu como **cliente**, preciso logar no sistema com através de um usuário e uma senha.
+- Eu como **cliente**, preciso conseguir ver as informações das pizzas, com seu nome, preço, categorias, igredientes e os preços pelo seus tamanhos.
+- Eu como **atendente**, preciso conseguir ver as informações do cliente que fez o pedido, como: Estado Civil,  data de nascimento, número de telefone, endereço, nome, email e sexo. Sendo o campo endereço nome, email e número de telefone obrigatórios.
+- Eu como **cliente** tenho que conseguir fazer um pedido, e tenho que poder escolher a pizza, o tamanho, quantidade e ingredientes que gostaria de remover.
+- Eu como **cliente** preciso informar o método de pagamento ao fazer o pedido.
+- Eu como **atendente** tenho que conseguir visualizar o valor de um pedido e de seus items que estavam no momento da venda.
+- Eu como **cliente** tenho que conseguir visualizar o status atual do pedido.
+- Eu como **atendente** tenho que visualiar o endereço de um pedido assim com as informações pessoais do cliente que o pediu
+- Eu como **cliente** tenho que conseguir remover os igrêdientes de um item específcio do meu pedido.
+- Eu como **atendente** preciso poder desativar uma pizza do cardápio quando não houver mais disponibilidade dela.
+- Eu como **cliente** preciso ter muitos endereços e preciso de um endereço padrão.
+- Eu como **atendente** preciso cadastrar varias categorias em uma pizza.
