@@ -1,4 +1,3 @@
-- Entidades Principais, Pizza, Ordem, Cliente
 - Eu como **cliente**, preciso logar no sistema com através de um usuário e uma senha.
 - Eu como **cliente**, preciso conseguir ver as informações das pizzas, com seu nome, preço, categorias, igredientes e os preços pelo seus tamanhos.
 - Eu como **atendente**, preciso conseguir ver as informações do cliente que fez o pedido, como: Estado Civil,  data de nascimento, número de telefone, endereço, nome, email e sexo. Sendo o campo endereço nome, email e número de telefone obrigatórios.
