@@ -6,6 +6,8 @@
 | View a order | GET | /orders/:id | 200 |
 | Make a order| POST | /orders | 201 |
 | Login | POST | /login | 200 |
-| Logout | POST | /logout | 200 |
 | Register | POST | /users | 200 |
 | List igredients | GET | /igredients | 200 |
+
+## attendant routes
+[TODO]
