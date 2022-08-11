@@ -1,3 +1,4 @@
+## client routes
 | Description | Method | Route | Http Response Code |
 |-------------|--------|-------|--------------------|
 | List all pizzas | GET | /pizzas | 200 |
