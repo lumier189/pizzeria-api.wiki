@@ -1,3 +1,11 @@
+# The concepts
+The database development is based on _Database Normalization Rules_ and some conventional rules:
+- The **entities** names are **plural**.
+- The **columns** names are in **singular**.
+- The **pivot** table **name** is in **singular** using the others two entities names **splited by underline**.
+- The **Foreign coluns** are origin table name in **singular** with **"_id"** sufix.
+- All **entities** has a PK in the **first column** named **id**.
+
 ## Main Entities
 - Pizza
 - Order
