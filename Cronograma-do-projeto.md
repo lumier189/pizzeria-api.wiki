@@ -1,5 +1,5 @@
-- [Levantamento de requisitos](https://github.com/vituhugo/pizzeria/wiki/Levantamento-de-requisitos)
-- [Definição do banco de dados](https://github.com/vituhugo/pizzeria/wiki/Database-definition)
-- Definição de rotas
-- Definição das requisições e respostas HTTP
-- Desenvolvimento da API
+- [Requirements gathering](https://github.com/vituhugo/pizzeria/wiki/Levantamento-de-requisitos)
+- [Database definitions](https://github.com/vituhugo/pizzeria/wiki/Database-definition)
+- [Routes definitions](https://github.com/vituhugo/pizzeria/wiki/Routes-definitions)
+- [Request and responses definitions](https://documenter.getpostman.com/view/2650664/VUjQm4Zw)
+- [Coding]()
