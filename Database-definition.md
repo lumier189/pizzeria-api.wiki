@@ -1,4 +1,4 @@
-# The concepts
+## The concepts
 The database development is based on _Database Normalization Rules_ and some conventional rules:
 - The **entities** names are **plural**.
 - The **columns** names are in **singular**.
