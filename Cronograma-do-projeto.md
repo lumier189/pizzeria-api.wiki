@@ -1,4 +1,4 @@
-- [Requirements gathering](https://github.com/vituhugo/pizzeria/wiki/Levantamento-de-requisitos)
+- [Requirements gathering](https://github.com/vituhugo/pizzeria/wiki/Requirements-gathering)
 - [Database definitions](https://github.com/vituhugo/pizzeria/wiki/Database-definition)
 - [Routes definitions](https://github.com/vituhugo/pizzeria/wiki/Routes-definitions)
 - [Request and responses definitions](https://documenter.getpostman.com/view/2650664/VUjQm4Zw)
