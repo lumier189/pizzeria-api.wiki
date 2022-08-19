@@ -6,7 +6,7 @@
 | View a order | GET | /orders/:id | 200 |
 |  Order| POST | /orders | 201 |
 | Login | POST | /login | 200 |
-| Register | POST | /Clients | 201 |
+| Register | POST | /clients | 201 |
 | List igredients | GET | /igredients | 200 |
 
 ## attendant routes
