@@ -13,7 +13,7 @@ The database development is based on _Database Normalization Rules_ and some con
 
 ## MER diagram
 
-![diagrama MER](https://media.discordapp.net/attachments/659784900039278621/1007047404303962224/EER.png?width=811&height=661)
+![diagrama MER](https://user-images.githubusercontent.com/108551838/185517402-b06c5359-243b-453b-9a46-ce69cfeb8420.png)
 
 _Developer by: Luis Eduardo_
 
